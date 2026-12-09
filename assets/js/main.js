@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  // Куда отправлять заявку (серверная функция Vercel, которая передаёт данные в amoCRM)
+  // Куда отправлять заявку (функция Netlify, которая передаёт данные в amoCRM)
   var ENDPOINT = '/api/send';
 
   var header = document.getElementById('header');
