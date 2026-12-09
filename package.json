@@ -1,0 +1,7 @@
+{
+  "name": "visela-landing",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Visela Global — Work & Travel Германия, лендинг с отправкой заявок в amoCRM",
+  "engines": { "node": ">=18" }
+}
